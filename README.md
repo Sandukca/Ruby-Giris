@@ -19,11 +19,15 @@ Vize sınavları yapıldı.
 
 Vize sonrası hafta olduğu için laboratuvar uygulaması iptal edildi.
 
-### Hafta 8: Çalışma ödevi
+### Hafta 8: Ctrl-Ö
+
+02.12.2026 tarihinde "Ctrl-Ö Etkinliği" dolayısıyla laboratuvar uygulaması yapılmadı.
+
+### Hafta 9: Çalışma Ödevi
 
 | Dosya | Konu | Açıklama |
 | --- | --- | --- |
-| [Hafta-8-Odev.md](Hafta-8-Odev.md) | Sağa yaslı dik üçgen | Tek `while` döngüsü ve yazıyı sayıyla çarpma (`" " * n`) ile yıldızlardan dik üçgen çizme. Teslim edilmez. Çözüm, sık yapılan hatalar ve 6 "Kendiniz deneyiniz" şekli. |
+| [Hafta-9-Odev.md](Hafta-9-Odev.md) | Sağa yaslı dik üçgen | Tek `while` döngüsü ve yazıyı sayıyla çarpma (`" " * n`) ile yıldızlardan dik üçgen çizme. Teslim edilmez. Çözüm, sık yapılan hatalar ve 6 "Kendiniz deneyiniz" şekli. |
 
 ### Hafta 9: Uygulama
 

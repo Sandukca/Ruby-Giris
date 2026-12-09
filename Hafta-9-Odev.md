@@ -1,4 +1,4 @@
-# Ruby Çalışma Ödevi: Hafta 8
+# Ruby Çalışma Ödevi: Hafta 9
 
 ## Sağa yaslı dik üçgen
 
@@ -46,8 +46,8 @@ Hafta 5'teki gibi masaüstünde bir klasör açıp içinde `main.rb` dosyasını
 >
 > ```bash
 > cd /mnt/c/Users/vagrant/Desktop   # okul bilgisayarında masaüstüne gitmektedir
-> mkdir Hafta8                      # Hafta8 adında bir klasör oluşturmaktadır
-> cd Hafta8                         # Hafta8 klasörüne girmektedir
+> mkdir Hafta9                      # Hafta9 adında bir klasör oluşturmaktadır
+> cd Hafta9                         # Hafta9 klasörüne girmektedir
 > touch main.rb                     # boş bir main.rb dosyası oluşturmaktadır
 > code main.rb                      # main.rb dosyasını VS Code editöründe açmaktadır
 > ```
@@ -394,7 +394,7 @@ Döngü `i` değeri `n`'ye eşit olduğunda durmaktadır. Bu yüzden en alttaki,
 
 ## Kendiniz deneyiniz
 
-Aşağıdaki şekilleri de birer programla çiziniz. Her birinde yine kullanıcıdan `n` alınız ve tek bir `while` döngüsü kullanınız. Her şekil için `Hafta8` klasöründe ayrı bir dosya oluşturunuz (örneğin `touch sola.rb`) ve programınızı verilen komutla çalıştırınız. Programlarınızı yine 1 ile 50 arasındaki değerlerle deneyiniz.
+Aşağıdaki şekilleri de birer programla çiziniz. Her birinde yine kullanıcıdan `n` alınız ve tek bir `while` döngüsü kullanınız. Her şekil için `Hafta9` klasöründe ayrı bir dosya oluşturunuz (örneğin `touch sola.rb`) ve programınızı verilen komutla çalıştırınız. Programlarınızı yine 1 ile 50 arasındaki değerlerle deneyiniz.
 
 1. **Sola yaslı dik üçgen:** Yıldızlar sola dayalıdır, satır başında boşluk yoktur.
 
