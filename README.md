@@ -24,3 +24,9 @@ Vize sonrası hafta olduğu için laboratuvar uygulaması iptal edildi.
 | Dosya | Konu | Açıklama |
 | --- | --- | --- |
 | [Hafta-8-Odev.md](Hafta-8-Odev.md) | Sağa yaslı dik üçgen | Tek `while` döngüsü ve yazıyı sayıyla çarpma (`" " * n`) ile yıldızlardan dik üçgen çizme. Teslim edilmez. Çözüm, sık yapılan hatalar ve 6 "Kendiniz deneyiniz" şekli. |
+
+### Uygulama: Yan yana eğik kareler
+
+| Dosya | Konu | Açıklama |
+| --- | --- | --- |
+| [Uygulama-B.md](Uygulama-B.md) | Yan yana eğik kareler | Kenarı `n` olan `n` tane sağa eğik kareyi tek `while` döngüsüyle yan yana çizme. Laboratuvarda canlı kodlanmaktadır. |
