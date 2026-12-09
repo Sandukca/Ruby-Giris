@@ -1,4 +1,4 @@
-# Ruby Uygulama Sınavı: B Grubu
+# Ruby Uygulama Sınavı: A Grubu
 
 **Süre:** 75 dakika · **Puan:** 100
 
@@ -41,11 +41,11 @@ Programınızı iki şekilde çalıştırabilirsiniz:
 
 ---
 
-## Soru: Yan yana eğik kareler
+## Soru: Yan yana tepeler
 
-Kullanıcıdan bir tam sayı (`n`) okuyunuz. `*` karakterleriyle çizilmiş, **kenarı `n` olan sağa eğik kareden `n` tanesini yan yana** ekrana yazdırınız. Sağa eğik kare (paralelkenar), her satırı bir öncekine göre bir karakter sola kaymış bir karedir.
+Kullanıcıdan bir tam sayı (`n`) okuyunuz. `*` karakterleriyle çizilmiş, **`n` satır yüksekliğindeki tepeden `n` tanesini yan yana** ekrana yazdırınız.
 
-`n` sayısı hem bir karenin kenar uzunluğu (satır sayısı ve bir satırdaki yıldız sayısı) hem de yan yana dizilecek kare sayısıdır.
+`n` sayısı hem bir tepenin yüksekliği (satır sayısı) hem de yan yana dizilecek tepe sayısıdır.
 
 **Kurallar**
 
@@ -53,19 +53,20 @@ Kullanıcıdan bir tam sayı (`n`) okuyunuz. `*` karakterleriyle çizilmiş, **k
 - Programda **tek bir `while` döngüsü** kullanınız.
 - Ekrana yalnızca şekli yazdırınız. "Bir sayı giriniz" gibi bir mesaj yazdırmayınız.
 - Negatif değer girilme ihtimalini düşünmeyiniz. `n` her zaman 1 ile 50 arasında bir tam sayıdır.
-- Yan yana iki kare arasında **bir boşluk** bulunmalıdır.
 - Satır sonundaki boşluklar önemli değildir.
 
 **Şekli tanıyalım**
 
-Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası `n` yıldızdır ve kareler birbirinden bir boşlukla ayrılmaktadır. Satırlar yukarıdan aşağıya doğru birer karakter sola kaydığı için kareler sağa eğik görünmektedir. Son satır en soldan başlamaktadır. Aşağıda `n = 4` için boşluklar `░` ile gösterilmiştir:
+Her tepe `2 × n` karakter genişliğinde bir alana çizilmektedir. Tepenin `i`. satırında `2 × i` yıldız bulunmaktadır ve yıldızlar alanın tam ortasındadır. Yıldızların solunda ve sağında eşit sayıda boşluk vardır. Aşağıda `n = 4` için boşluklar `░` ile gösterilmiştir:
 
 ```
-░░░****░****░****░****░
-░░****░****░****░****░
-░****░****░****░****░
-****░****░****░****░
+░░░**░░░░░░**░░░░░░**░░░░░░**░░░
+░░****░░░░****░░░░****░░░░****░░
+░******░░******░░******░░******░
+********************************
 ```
+
+Son satırda tepelerin arasında boşluk kalmadığı için yıldızlar birleşmektedir.
 
 ---
 
@@ -82,7 +83,7 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
-> * 
+> **
 > ```
 
 **n = 2**
@@ -96,8 +97,8 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
->  ** ** 
-> ** ** 
+>  **  **  
+> ********
 > ```
 
 **n = 3**
@@ -111,9 +112,9 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
->   *** *** *** 
->  *** *** *** 
-> *** *** *** 
+>   **    **    **    
+>  ****  ****  ****  
+> ******************
 > ```
 
 **n = 4**
@@ -127,10 +128,10 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
->    **** **** **** **** 
->   **** **** **** **** 
->  **** **** **** **** 
-> **** **** **** **** 
+>    **      **      **      **      
+>   ****    ****    ****    ****    
+>  ******  ******  ******  ******  
+> ********************************
 > ```
 
 **n = 5**
@@ -144,11 +145,11 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
->     ***** ***** ***** ***** ***** 
->    ***** ***** ***** ***** ***** 
->   ***** ***** ***** ***** ***** 
->  ***** ***** ***** ***** ***** 
-> ***** ***** ***** ***** ***** 
+>     **        **        **        **        **        
+>    ****      ****      ****      ****      ****      
+>   ******    ******    ******    ******    ******    
+>  ********  ********  ********  ********  ********  
+> **************************************************
 > ```
 
 **n = 7**
@@ -162,22 +163,21 @@ Her satırda `n` kare yan yana durmaktadır. Her karenin bu satırdaki parçası
 > **🖥️ Çıktı**
 >
 > ```
->       ******* ******* ******* ******* ******* ******* ******* 
->      ******* ******* ******* ******* ******* ******* ******* 
->     ******* ******* ******* ******* ******* ******* ******* 
->    ******* ******* ******* ******* ******* ******* ******* 
->   ******* ******* ******* ******* ******* ******* ******* 
->  ******* ******* ******* ******* ******* ******* ******* 
-> ******* ******* ******* ******* ******* ******* ******* 
+>       **            **            **            **            **            **            **            
+>      ****          ****          ****          ****          ****          ****          ****          
+>     ******        ******        ******        ******        ******        ******        ******        
+>    ********      ********      ********      ********      ********      ********      ********      
+>   **********    **********    **********    **********    **********    **********    **********    
+>  ************  ************  ************  ************  ************  ************  ************  
+> **************************************************************************************************
 > ```
 
 ---
 
 ## Programınızı kontrol ediniz
 
-- `n = 1` için yalnızca tek bir `*` yazılmalıdır.
+- `n = 1` için yalnızca `**` yazılmalıdır.
 - Çıktıda tam olarak `n` satır bulunmalıdır. Başta ya da sonda boş satır olmamalıdır.
-- Her satırda `n × n` tane yıldız bulunmalıdır. Örneğin `n = 5` için her satırda 25 yıldız.
-- İlk satır `n − 1` boşlukla, son satır boşluksuz başlamalıdır.
-- Kareler sağa eğik olmalıdır: üstteki satırlar daha sağdan başlamaktadır.
+- Son satırda `2 × n × n` tane yıldız bulunmalıdır. Örneğin `n = 5` için 50 yıldız.
+- Tepelerin sivri uçları (ilk satırdaki `**` grupları) birbirinden eşit uzaklıkta olmalıdır.
 - Programınızı en az bir de büyük değerle (örneğin `echo "12" | ruby main.rb`) deneyiniz.
