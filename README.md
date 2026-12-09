@@ -37,3 +37,9 @@ Laboratuvarda iki oturumda canlı kodlanmıştır. Program `Hafta9` klasöründe
 | --- | --- | --- | --- |
 | 1. oturum | [Uygulama-B.md](Uygulama-B.md) | Yan yana eğik kareler: kenarı `n` olan `n` tane sağa eğik kareyi tek `while` döngüsüyle yan yana çizme. | [Uygulama-B-cozum.md](Uygulama-B-cozum.md) |
 | 2. oturum | [Uygulama-A.md](Uygulama-A.md) | Yan yana tepeler: `n` satır yüksekliğindeki `n` tepeyi tek `while` döngüsüyle yan yana çizme. | [Uygulama-A-cozum.md](Uygulama-A-cozum.md) |
+
+### Hafta 10: Çalışma ödevi
+
+| Dosya | Konu | Açıklama |
+| --- | --- | --- |
+| [Hafta-10-Odev.md](Hafta-10-Odev.md) | Barkod Doğrulayıcı: dizgiler ve diziler | 13 haneli EAN-13 barkodlarının kontrol basamağını hesaplayıp geçerliliğini ve ülkesini (868/869: Türkiye) bulma. Sayfada ödev için gereken dizgi konuları (enterpolasyon, ASCII, `ord`/`chr`, temel dizgi metotları) ve dizi konuları (`each`, bloklar, `select`, `map`, `all?`, `sort`, ...) bol örnek ve "Kendiniz deneyiniz" sorularıyla tekrar edilmektedir. Teslim edilmez. Çözüm, sık yapılan hatalar ve bitirenler için 3 ek egzersiz. |
