@@ -25,8 +25,11 @@ Vize sonrası hafta olduğu için laboratuvar uygulaması iptal edildi.
 | --- | --- | --- |
 | [Hafta-8-Odev.md](Hafta-8-Odev.md) | Sağa yaslı dik üçgen | Tek `while` döngüsü ve yazıyı sayıyla çarpma (`" " * n`) ile yıldızlardan dik üçgen çizme. Teslim edilmez. Çözüm, sık yapılan hatalar ve 6 "Kendiniz deneyiniz" şekli. |
 
-### Uygulama: Yan yana tepeler
+### Hafta 9: Uygulama
 
-| Dosya | Konu | Açıklama |
-| --- | --- | --- |
-| [Uygulama-A.md](Uygulama-A.md) | Yan yana tepeler | `n` satır yüksekliğindeki `n` tepeyi tek `while` döngüsüyle yan yana çizme. Laboratuvarda canlı kodlanmaktadır. |
+Laboratuvarda iki oturumda canlı kodlanmıştır. Program `Hafta9` klasöründe `main.rb` dosyasına yazılmaktadır.
+
+| Oturum | Soru | Konu | Çözüm |
+| --- | --- | --- | --- |
+| 1. oturum | [Uygulama-B.md](Uygulama-B.md) | Yan yana eğik kareler: kenarı `n` olan `n` tane sağa eğik kareyi tek `while` döngüsüyle yan yana çizme. | [Uygulama-B-cozum.md](Uygulama-B-cozum.md) |
+| 2. oturum | [Uygulama-A.md](Uygulama-A.md) | Yan yana tepeler: `n` satır yüksekliğindeki `n` tepeyi tek `while` döngüsüyle yan yana çizme. | [Uygulama-A-cozum.md](Uygulama-A-cozum.md) |

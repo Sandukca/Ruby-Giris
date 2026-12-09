@@ -24,8 +24,8 @@ Masaüstünde bir klasör açıp içinde `main.rb` dosyasını oluşturunuz:
 >
 > ```bash
 > cd /mnt/c/Users/vagrant/Desktop   # okul bilgisayarında masaüstüne gitmektedir
-> mkdir Hafta8                      # Hafta8 adında bir klasör oluşturmaktadır
-> cd Hafta8                         # Hafta8 klasörüne girmektedir
+> mkdir Hafta9                      # Hafta9 adında bir klasör oluşturmaktadır
+> cd Hafta9                         # Hafta9 klasörüne girmektedir
 > touch main.rb                     # boş bir main.rb dosyası oluşturmaktadır
 > code main.rb                      # main.rb dosyasını VS Code editöründe açmaktadır
 > ```
