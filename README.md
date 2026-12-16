@@ -51,3 +51,4 @@ Laboratuvarda iki oturumda yapılmaktadır. Süre 50 dakikadır. Program `Hafta1
 | Oturum | Soru | Konu |
 | --- | --- | --- |
 | 1. oturum | [Hafta-10-Uygulama-A.md](Hafta-10-Uygulama-A.md) | Parola denetleyicisi: parolaları dört kurala (uzunluk, büyük harf, küçük harf, rakam) göre denetleme, eksikleri listeleme ve en uzun güçlü parolayı bulma. |
+| 2. oturum | [Hafta-10-Uygulama-B.md](Hafta-10-Uygulama-B.md) | T.C. Kimlik No doğrulayıcı: numaraların biçimini ve iki kontrol hanesini denetleyip `GEÇERLİ` / `HATALI` / `BİÇİM HATALI` sonucunu yazma. |
