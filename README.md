@@ -46,9 +46,9 @@ Laboratuvarda iki oturumda canlı kodlanmıştır. Program `Hafta9` klasöründe
 
 ### Hafta 10: Uygulama
 
-Laboratuvarda iki oturumda yapılmaktadır. Süre 50 dakikadır. Program `Hafta10` klasöründe `main.rb` dosyasına yazılmaktadır.
+Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta10` klasöründe `main.rb` dosyasına yazılmaktadır.
 
-| Oturum | Soru | Konu |
-| --- | --- | --- |
-| 1. oturum | [Hafta-10-Uygulama-A.md](Hafta-10-Uygulama-A.md) | Parola denetleyicisi: parolaları dört kurala (uzunluk, büyük harf, küçük harf, rakam) göre denetleme, eksikleri listeleme ve en uzun güçlü parolayı bulma. |
-| 2. oturum | [Hafta-10-Uygulama-B.md](Hafta-10-Uygulama-B.md) | T.C. Kimlik No doğrulayıcı: numaraların biçimini ve iki kontrol hanesini denetleyip `GEÇERLİ` / `HATALI` / `BİÇİM HATALI` sonucunu yazma. |
+| Oturum | Soru | Konu | Çözüm |
+| --- | --- | --- | --- |
+| 1. oturum | [Hafta-10-Uygulama-A.md](Hafta-10-Uygulama-A.md) | Parola denetleyicisi: parolaları dört kurala (uzunluk, büyük harf, küçük harf, rakam) göre denetleme, eksikleri listeleme ve en uzun güçlü parolayı bulma. | [Hafta-10-Uygulama-A-cozum.md](Hafta-10-Uygulama-A-cozum.md) |
+| 2. oturum | [Hafta-10-Uygulama-B.md](Hafta-10-Uygulama-B.md) | T.C. Kimlik No doğrulayıcı: numaraların biçimini ve iki kontrol hanesini denetleyip `GEÇERLİ` / `HATALI` / `BİÇİM HATALI` sonucunu yazma. | [Hafta-10-Uygulama-B-cozum.md](Hafta-10-Uygulama-B-cozum.md) |
