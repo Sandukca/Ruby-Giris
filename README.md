@@ -43,3 +43,11 @@ Laboratuvarda iki oturumda canlı kodlanmıştır. Program `Hafta9` klasöründe
 | Dosya | Konu | Açıklama |
 | --- | --- | --- |
 | [Hafta-10-Odev.md](Hafta-10-Odev.md) | Barkod Doğrulayıcı: dizgiler ve diziler | 13 haneli EAN-13 barkodlarının kontrol basamağını hesaplayıp geçerliliğini ve ülkesini (868/869: Türkiye) bulma. Sayfada ödev için gereken dizgi konuları (enterpolasyon, ASCII, `ord`/`chr`, temel dizgi metotları) ve dizi konuları (`each`, bloklar, `select`, `map`, `all?`, `sort`, ...) bol örnek ve "Kendiniz deneyiniz" sorularıyla tekrar edilmektedir. Teslim edilmez. Çözüm, sık yapılan hatalar ve bitirenler için 3 ek egzersiz. |
+
+### Hafta 10: Uygulama
+
+Laboratuvarda iki oturumda yapılmaktadır. Süre 50 dakikadır. Program `Hafta10` klasöründe `main.rb` dosyasına yazılmaktadır.
+
+| Oturum | Soru | Konu |
+| --- | --- | --- |
+| 1. oturum | [Hafta-10-Uygulama-A.md](Hafta-10-Uygulama-A.md) | Parola denetleyicisi: parolaları dört kurala (uzunluk, büyük harf, küçük harf, rakam) göre denetleme, eksikleri listeleme ve en uzun güçlü parolayı bulma. |
