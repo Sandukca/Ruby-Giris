@@ -49,7 +49,7 @@ Sayfadaki her kutunun üstünde, o kutunun nereye yazılacağını gösteren bir
 >
 > ```ruby
 > def double_and_print(number)
->   puts number * 2
+>   puts "metodun içindeki puts → #{number * 2}"
 > end
 >
 > def double(number)
@@ -58,7 +58,9 @@ Sayfadaki her kutunun üstünde, o kutunun nereye yazılacağını gösteren bir
 >
 > first = double_and_print(5)
 > second = double(5)
+> print 'p first               → '
 > p first
+> print 'p second              → '
 > p second
 > ```
 
@@ -71,12 +73,14 @@ Sayfadaki her kutunun üstünde, o kutunun nereye yazılacağını gösteren bir
 > **🖥️ Çıktı**
 >
 > ```
-> 10
-> nil
-> 10
+> metodun içindeki puts → 10
+> p first               → nil
+> p second              → 10
 > ```
 
-`double_and_print(5)` sayıyı ekrana yazmakta ama `nil` döndürmektedir; bu yüzden `first` değişkeninde hiçbir şey yoktur. `double(5)` ise `10` döndürmektedir ve bu değer başka bir metotta, bir karşılaştırmada ya da enterpolasyonda kullanılabilmektedir.
+Her satırın solundaki ön ek, o satırı hangi komutun yazdığını göstermektedir. `print` komutu `puts` gibidir ama satır sonuna geçmediği için ardından gelen `p` aynı satıra yazmaktadır.
+
+`double_and_print(5)` sayıyı ekrana yazmakta (1. satır) ama `nil` döndürmektedir; bu yüzden `first` değişkeninde hiçbir şey yoktur. `double(5)` ise `10` döndürmektedir ve bu değer başka bir metotta, bir karşılaştırmada ya da enterpolasyonda kullanılabilmektedir.
 
 ### Şablonla çalışma adımları
 

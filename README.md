@@ -57,4 +57,4 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 
 | Dosya | Konu | Açıklama |
 | --- | --- | --- |
-| [Hafta-11-Odev.md](Hafta-11-Odev.md) | Metotlarla iş bölümü | Bir programı tek iş yapan, değer döndüren metotlara bölme: kurallar, `puts` ile döndürme farkı, Ruby dosyasının nasıl icra edildiği (tanım ve çağrı), şablonla çalışma adımları. Egzersiz 1 (not karnesi) adım adım çözümlü; egzersiz 2–5 (süre toplayıcı, palindrom ve anagram, Sezar şifresi, plaka denetimi) yalnızca şablon ve beklenen çıktılarla. Teslim edilmez. |
+| [Hafta-11-Odev.md](Hafta-11-Odev.md) | Metotlarla iş bölümü | Bir programı tek iş yapan, değer döndüren metotlara bölme: kurallar, `puts` ile yazdırma ve `return` ile döndürme farkı (her çıktı satırında hangi komutun yazdığı belirtilmiştir), Ruby dosyasının nasıl icra edildiği (`icra.rb` deneyleri: metot tanımı ve çağrısı, ana program), şablonla çalışma adımları. Egzersiz 1 (not karnesi) adım adım çözümlü; egzersiz 2–5 (süre toplayıcı, palindrom ve anagram, Sezar şifresi, plaka denetimi) yalnızca şablon ve beklenen çıktılarla. Teslim edilmez. |
