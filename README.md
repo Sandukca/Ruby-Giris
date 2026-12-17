@@ -52,3 +52,9 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 | --- | --- | --- | --- |
 | 1. oturum | [Hafta-10-Uygulama-A.md](Hafta-10-Uygulama-A.md) | Parola denetleyicisi: parolaları dört kurala (uzunluk, büyük harf, küçük harf, rakam) göre denetleme, eksikleri listeleme ve en uzun güçlü parolayı bulma. | [Hafta-10-Uygulama-A-cozum.md](Hafta-10-Uygulama-A-cozum.md) |
 | 2. oturum | [Hafta-10-Uygulama-B.md](Hafta-10-Uygulama-B.md) | T.C. Kimlik No doğrulayıcı: numaraların biçimini ve iki kontrol hanesini denetleyip `GEÇERLİ` / `HATALI` / `BİÇİM HATALI` sonucunu yazma. | [Hafta-10-Uygulama-B-cozum.md](Hafta-10-Uygulama-B-cozum.md) |
+
+### Hafta 11: Çalışma ödevi
+
+| Dosya | Konu | Açıklama |
+| --- | --- | --- |
+| [Hafta-11-Odev.md](Hafta-11-Odev.md) | Metotlarla iş bölümü | Bir programı tek iş yapan, değer döndüren metotlara bölme: kurallar, `puts` ile döndürme farkı, Ruby dosyasının nasıl icra edildiği (tanım ve çağrı), şablonla çalışma adımları. Egzersiz 1 (not karnesi) adım adım çözümlü; egzersiz 2–5 (süre toplayıcı, palindrom ve anagram, Sezar şifresi, plaka denetimi) yalnızca şablon ve beklenen çıktılarla. Teslim edilmez. |
