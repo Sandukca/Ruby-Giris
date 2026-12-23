@@ -64,3 +64,4 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 | Oturum | Soru | Konu |
 | --- | --- | --- |
 | 1. oturum | [Hafta-11-Uygulama-A.md](Hafta-11-Uygulama-A.md) | Market fişi: verilen 6 içi boş metodu doldurarak programı metotlara bölme. |
+| 2. oturum | [Hafta-11-Uygulama-B.md](Hafta-11-Uygulama-B.md) | Otopark ücreti: verilen 6 içi boş metodu doldurarak programı metotlara bölme. |
