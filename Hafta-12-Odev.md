@@ -26,7 +26,7 @@ Sayfadaki her kutunun üstünde, o kutunun nereye yazılacağını gösteren bir
 | Kutu başlığı | Ne yapılmalı |
 | --- | --- |
 | ⌨️ **Terminal** | Komutu terminale yazınız ve Enter'a basınız. |
-| 📄 **dosya adı** (örneğin `siklik.rb`) | Kodu VS Code'da o dosyaya yazınız ve **Ctrl + S** ile kaydediniz. Bu kod terminale yazılmaz. |
+| 📄 **dosya adı** (örneğin `frekans.rb`) | Kodu VS Code'da o dosyaya yazınız ve **Ctrl + S** ile kaydediniz. Bu kod terminale yazılmaz. |
 | 🖥️ **Çıktı** | Programın ekrana yazdığı sonuçtur. Kendi programınızın çıktısıyla karşılaştırınız. |
 
 **Kutulardaki kodda, yorumlarda ve çıktılarda Türkçe karakter (ç, ğ, ı, ö, ş, ü) kullanılmamıştır:** `sözlük` yerine `sozluk`, `boş` yerine `bos` yazılmıştır. Kendi programlarınızda da Türkçe karakter kullanmayınız.
@@ -38,11 +38,11 @@ Sayfadaki her kutunun üstünde, o kutunun nereye yazılacağını gösteren bir
 > **⌨️ Terminal**
 >
 > ```bash
-> cd /mnt/c/Users/vagrant/Desktop                                       # okul bilgisayarinda masaustune gitmektedir
-> mkdir Hafta12                                                          # Hafta12 adinda bir klasor olusturmaktadir
-> cd Hafta12                                                             # Hafta12 klasorune girmektedir
-> touch sozluk.rb kapsam.rb durum.rb siklik.rb optik.rb stok.rb          # bos dosyalar olusturmaktadir
-> code .                                                                 # klasoru VS Code editorunde acmaktadir
+> cd /mnt/c/Users/vagrant/Desktop                                   # okul bilgisayarinda masaustune gitmektedir
+> mkdir Hafta12                                                     # Hafta12 adinda bir klasor olusturmaktadir
+> cd Hafta12                                                        # Hafta12 klasorune girmektedir
+> touch sozluk.rb kapsam.rb durum.rb frekans.rb optik.rb stok.rb    # bos dosyalar olusturmaktadir
+> code .                                                            # klasoru VS Code editorunde acmaktadir
 > ```
 
 Bölüm 2'deki denemeler `sozluk.rb`, Bölüm 3'teki denemeler `kapsam.rb`, Bölüm 4'teki deneme `durum.rb` dosyasına yazılmaktadır. Her yeni denemede dosyanın eski içeriğini silip yenisini yazınız.
@@ -559,7 +559,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 > **⌨️ Terminal**
 >
 > ```bash
-> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby siklik.rb
+> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -577,7 +577,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 > **⌨️ Terminal**
 >
 > ```bash
-> echo "Nush ile uslanmayani etmeli tekdir; tekdir ile uslanmayanin hakki kotektir." | ruby siklik.rb
+> echo "Nush ile uslanmayani etmeli tekdir; tekdir ile uslanmayanin hakki kotektir." | ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -594,7 +594,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 
 ### Şablon
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > # Kelimeyi kucuk harfe cevirip icindeki . , ; : ! ? isaretlerini silerek dondurmelidir.
@@ -649,7 +649,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 
 `Bir` ile `bir`, ya da `icinde,` ile `icinde` aynı kelime sayılmalıdır. Bu yüzden her kelime önce küçük harfe çevrilmekte (`downcase`), sonra içindeki noktalama işaretleri silinmektedir (`delete`). `delete` metoduna verilen dizgideki **her karakter** ayrı ayrı silinmektedir. `words_of` metodu metni `split` ile kelimelere ayırmakta ve `map` ile her kelimeyi `clean_word` metoduna göndermektedir:
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def clean_word(word)
@@ -669,7 +669,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 > **⌨️ Terminal**
 >
 > ```bash
-> ruby siklik.rb
+> ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -684,7 +684,7 @@ Sayıları eşit olan kelimeler alfabetik sırayla yazdırılmaktadır.
 
 Bu metot Bölüm 2.6'daki sayma kalıbının aynısıdır. Metodun içinde boş bir sözlük oluşturulmakta, doldurulmakta ve son satırda **döndürülmektedir**. Son satırdaki `counts` unutulursa metot sözlüğü değil, `each` ifadesinin sonucunu döndürmektedir (bkz. Sık yapılan hatalar).
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def frequencies(words)
@@ -703,7 +703,7 @@ Bu metot Bölüm 2.6'daki sayma kalıbının aynısıdır. Metodun içinde boş 
 > **⌨️ Terminal**
 >
 > ```bash
-> ruby siklik.rb
+> ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -720,7 +720,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 
 `singles` metodunda `select` ile sayısı 1 olan kayıtlar seçilmekte (sonuç yine bir sözlüktür), `keys` ile de yalnızca kelimeler alınmaktadır:
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def top(counts, n)
@@ -739,7 +739,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 > **⌨️ Terminal**
 >
 > ```bash
-> ruby siklik.rb
+> ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -753,7 +753,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 
 `label` metodunda Bölüm 4'teki `case/when` ve aralık kullanılmaktadır. `list_text` metodu Hafta 11'den bilinmektedir:
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def label(count)
@@ -782,7 +782,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 > **⌨️ Terminal**
 >
 > ```bash
-> ruby siklik.rb
+> ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -796,7 +796,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 
 ### Adım 5: Ana program
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > # ANA PROGRAM
@@ -817,7 +817,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 
 ### Tam çözüm
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def clean_word(word)
@@ -876,7 +876,7 @@ Bloğun döndürdüğü `[-count, word]` iki elemanlı bir dizidir. Ruby iki diz
 
 Sayma kalıbı anlaşıldıktan sonra `frequencies` metodu Bölüm 2.6'daki `tally` metoduyla tek satıra indirilebilmektedir. Bu sürüm sayfadaki her girdi için aynı çıktıyı vermektedir:
 
-> **📄 siklik.rb**
+> **📄 frekans.rb**
 >
 > ```ruby
 > def frequencies(words)
@@ -905,19 +905,19 @@ Bir kelime ilk kez görüldüğünde `counts[word]` değeri `nil` olduğu için 
 > **⌨️ Terminal**
 >
 > ```bash
-> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby siklik.rb
+> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
 >
 > ```
-> siklik.rb:12:in `block in frequencies': undefined method `+' for nil:NilClass (NoMethodError)
+> frekans.rb:12:in `block in frequencies': undefined method `+' for nil:NilClass (NoMethodError)
 >
 >     counts[word] += 1
 >                  ^
-> 	from siklik.rb:11:in `each'
-> 	from siklik.rb:11:in `frequencies'
-> 	from siklik.rb:42:in `<main>'
+> 	from frekans.rb:11:in `each'
+> 	from frekans.rb:11:in `frequencies'
+> 	from frekans.rb:42:in `<main>'
 > ```
 
 **2. Kelimeleri temizlememek**
@@ -927,7 +927,7 @@ Program hata vermemektedir ama sonuç yanlıştır: `Bir` ile `bir` ve `icinde,`
 > **⌨️ Terminal**
 >
 > ```bash
-> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby siklik.rb
+> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
@@ -949,13 +949,13 @@ Program hata vermemektedir ama sonuç yanlıştır: `Bir` ile `bir` ve `icinde,`
 > **⌨️ Terminal**
 >
 > ```bash
-> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby siklik.rb
+> echo "Bir varmis bir yokmus. Evvel zaman icinde, kalbur saman icinde, bir varmis bir yokmus." | ruby frekans.rb
 > ```
 
 > **🖥️ Çıktı**
 >
 > ```
-> siklik.rb:43:in `<main>': undefined method `values' for ["bir", "varmis", "bir", "yokmus", "evvel", "zaman", "icinde", "kalbur", "saman", "icinde", "bir", "varmis", "bir", "yokmus"]:Array (NoMethodError)
+> frekans.rb:43:in `<main>': undefined method `values' for ["bir", "varmis", "bir", "yokmus", "evvel", "zaman", "icinde", "kalbur", "saman", "icinde", "bir", "varmis", "bir", "yokmus"]:Array (NoMethodError)
 >
 > puts "Kelime sayisi: #{counts.values.sum}"
 >                              ^^^^^^^
