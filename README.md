@@ -65,3 +65,9 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 | --- | --- | --- |
 | 1. oturum | [Hafta-11-Uygulama-A.md](Hafta-11-Uygulama-A.md) | Market fişi: verilen 6 içi boş metodu doldurarak programı metotlara bölme. |
 | 2. oturum | [Hafta-11-Uygulama-B.md](Hafta-11-Uygulama-B.md) | Otopark ücreti: verilen 6 içi boş metodu doldurarak programı metotlara bölme. |
+
+### Hafta 12: Çalışma ödevi
+
+| Dosya | Konu | Açıklama |
+| --- | --- | --- |
+| [Hafta-12-Odev.md](Hafta-12-Odev.md) | Sözlük (Hash) ve `case/when` | Sözlük oluşturma, okuma, ekleme, `key?` ve `nil` tuzağı, `each`/`select`/`sort_by`/`max_by`, sözlükle sayma ve `tally`. Kapsam: ana programdaki değişkenin metotta görülmemesi, sözlüğü parametre olarak verme, değişmeyen tablolar için sabit, sayı ile sözlüğün metotta değiştirilmesi arasındaki fark, `!` ile biten metotlar. `case/when` ve aralıklar. Egzersiz 1–3 (kelime sıklığı, optik form, mini stok) adım adım çözümlü; bitirenler için 3 egzersiz (anagram grupları, tekilleştirme, fiyat listesi birleştirme) yalnızca şablon ve beklenen çıktılarla. Teslim edilmez. |
