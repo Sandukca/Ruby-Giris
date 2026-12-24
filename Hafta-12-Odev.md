@@ -4,7 +4,7 @@ Bu haftanın konusu **sözlüktür** (Ruby'deki adıyla `Hash`). Şimdiye kadar 
 
 - **Bölüm 2–4**'te sözlük, sözlüklerin metotlara nasıl verildiği ve `case/when` adım adım anlatılmaktadır. Her kutuyu kendiniz yazıp çalıştırınız.
 - **Egzersiz 1–3** (kelime sıklığı, optik form, mini stok) adım adım çözülmüştür. Önce şablona bakıp kendiniz çözmeyi deneyiniz, sonra çözümü okuyunuz.
-- **Bitirenler için** bölümündeki 3 egzersizde yalnızca şablon ve beklenen çıktı verilmiştir.
+- **Bitirenler için** bölümündeki 5 egzersizde yalnızca şablon ve beklenen çıktı verilmiştir.
 
 Bu bir **çalışma ödevidir**, teslim edilmeyecektir.
 
@@ -86,6 +86,14 @@ Sözlük süslü parantezlerle `{ }` yazılmaktadır. Her kayıtta anahtar ile d
 > 12
 > nil
 > ```
+
+> **Dikkat:** `=>` bir karşılaştırma işleci **değildir**. "Büyük ya da eşit" işleci `>=` olarak yazılmaktadır. Sözlükteki `=>` bir ok gibi okunmalıdır: `'elma' => 12` ifadesi "elma anahtarının karşılığı 12" anlamına gelmektedir.
+
+| Yazım | Anlamı | Nerede kullanılmaktadır? |
+| --- | --- | --- |
+| `>=` | büyük ya da eşit | karşılaştırmalarda: `count >= 3` |
+| `=>` | anahtarın karşılığı | sözlüklerde: `{ 'elma' => 12 }` |
+| `->` | "şu sonucu döndürür" | yalnızca bu sayfadaki şablon yorumlarında: `# Ornek: label(1) -> 'bir kez'` |
 
 Sözlükte bulunmayan bir anahtar (`'muz'`) istendiğinde hata verilmemekte, **`nil`** döndürülmektedir. Bu durum Bölüm 2.3'te yeniden ele alınmaktadır.
 
@@ -2003,7 +2011,7 @@ Fiyatlar değişmediği için `PRICES` sabitinde tutulmaktadır; `cost` metodu s
 
 ## 8. Bitirenler için
 
-Bu egzersizlerde yalnızca şablon ve beklenen çıktı verilmiştir. Klasörünüzde `anagram.rb`, `tekil.rb` ve `fiyat.rb` dosyalarını oluşturunuz.
+Bu egzersizlerde yalnızca şablon ve beklenen çıktı verilmiştir. Klasörünüzde `anagram.rb`, `tekil.rb`, `fiyat.rb`, `oy.rb` ve `mors.rb` dosyalarını oluşturunuz.
 
 ### 8.1 Anagram grupları
 
@@ -2173,4 +2181,179 @@ Bir satırda eski ve yeni fiyat listesi `|` işaretiyle ayrılarak okunmaktadır
 > seker: 35 TL
 > Degisenler: cay, seker
 > Yeniler: 
+> ```
+
+### 8.4 Oy sayımı
+
+Bir sınıf temsilcisi seçiminde verilen oylar tek satırda okunmaktadır; en az iki aday bulunmaktadır. Adaylar oylarına göre (eşitler alfabetik) sıralanıp yazdırılmaktadır. Tek kazanan varsa kazananın adı ve birinciyle ikinci arasındaki farkın etiketi (`basa bas`, `rahat`, `ezici`), en yüksek oyu birden fazla aday aldıysa berabere kalanlar yazdırılmaktadır. Sayma kalıbı Egzersiz 1'den, sıralama `top` metodundan bilinmektedir.
+
+> **📄 oy.rb**
+>
+> ```ruby
+> # Oy dizisinden aday => oy_sayisi sozlugunu olusturup dondurmelidir. tally kullanilmamalidir.
+> # Ornek: count_votes(['ali', 'veli', 'ali']) -> { 'ali' => 2, 'veli' => 1 }
+> def count_votes(votes)
+> end
+>
+> # Adaylari oya gore buyukten kucuge, esitleri alfabetik siralayip [aday, oy] ciftleri olarak dondurmelidir.
+> # Ornek: ranking({ 'veli' => 2, 'ali' => 3, 'ayse' => 2 }) -> [['ali', 3], ['ayse', 2], ['veli', 2]]
+> def ranking(counts)
+> end
+>
+> # En yuksek oyu alan adaylarin hepsini dizi olarak dondurmelidir.
+> # Ornek: winners({ 'ali' => 3, 'veli' => 2 }) -> ['ali']
+> #        winners({ 'ali' => 2, 'veli' => 2 }) -> ['ali', 'veli']
+> def winners(counts)
+> end
+>
+> # Birinci ile ikinci aday arasindaki oy farkini dondurmelidir.
+> # Ornek: margin({ 'ali' => 3, 'veli' => 2, 'ayse' => 1 }) -> 1
+> def margin(counts)
+> end
+>
+> # case/when ile farkin etiketini dondurmelidir: 1 ise 'basa bas', 2-3 ise 'rahat', daha coksa 'ezici'.
+> # Ornek: margin_label(1) -> 'basa bas'
+> #        margin_label(3) -> 'rahat'
+> #        margin_label(4) -> 'ezici'
+> def margin_label(margin)
+> end
+>
+> # Ana program:
+> # 1. Oylari gets.split ile okuyup sozlugu olusturunuz.
+> # 2. Adaylari sirali olarak oylariyla yazdiriniz.
+> # 3. Tek kazanan varsa adini ve farkin etiketini, yoksa berabere kalanlari yazdiriniz.
+> ```
+
+**Beklenen çıktı**
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "ali veli ali ayse veli ali" | ruby oy.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> ali: 3
+> veli: 2
+> ayse: 1
+> Kazanan: ali (basa bas)
+> ```
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "ali veli ali veli" | ruby oy.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> ali: 2
+> veli: 2
+> Beraberlik: ali, veli
+> ```
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "can can can can can ece" | ruby oy.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> can: 5
+> ece: 1
+> Kazanan: can (ezici)
+> ```
+
+### 8.5 Mors alfabesi
+
+Harflerin Mors kodları `MORSE` sabitinde verilmektedir. Okunan her kelime Mors koduna çevrilmekte, harf kodları arasına birer boşluk konmaktadır. Tabloda olmayan karakterler (rakam, noktalama) `?` ile gösterilmektedir. Son satırda kodlar yeniden harflere çevrilmektedir. Geri çevirmek için **kod => harf** biçiminde ters bir sözlük gerekmektedir; bu sözlük `reverse_table` metodunda `MORSE` sabiti dolaşılarak oluşturulmaktadır.
+
+> **📄 mors.rb**
+>
+> ```ruby
+> MORSE = {
+>   'a' => '.-', 'b' => '-...', 'c' => '-.-.', 'd' => '-..', 'e' => '.',
+>   'f' => '..-.', 'g' => '--.', 'h' => '....', 'i' => '..', 'j' => '.---',
+>   'k' => '-.-', 'l' => '.-..', 'm' => '--', 'n' => '-.', 'o' => '---',
+>   'p' => '.--.', 'q' => '--.-', 'r' => '.-.', 's' => '...', 't' => '-',
+>   'u' => '..-', 'v' => '...-', 'w' => '.--', 'x' => '-..-', 'y' => '-.--',
+>   'z' => '--..'
+> }
+>
+> # Harfin MORSE sabitindeki kodunu dondurmelidir. Harf tabloda yoksa '?' dondurmelidir.
+> # Ornek: encode_char('s') -> '...'
+> #        encode_char('!') -> '?'
+> def encode_char(char)
+> end
+>
+> # Kelimeyi kucuk harfe cevirip her harfi kodlamali, kodlari aralarinda birer boslukla dondurmelidir.
+> # Ornek: encode('Sos') -> '... --- ...'
+> def encode(word)
+> end
+>
+> # MORSE sabitini each ile dolasarak kod => harf sozlugunu olusturup dondurmelidir.
+> # Ornek: reverse_table['...'] -> 's'
+> #        reverse_table['---'] -> 'o'
+> def reverse_table
+> end
+>
+> # Bosluklarla ayrilmis kodlari harflere cevirip tek kelime olarak dondurmelidir.
+> # Ters tabloda olmayan kod icin '?' konmalidir.
+> # Ornek: decode('... --- ...') -> 'sos'
+> #        decode('.- ?') -> 'a?'
+> def decode(code)
+> end
+>
+> # Ana program:
+> # 1. Kelimeleri gets.split ile okuyunuz.
+> # 2. Her kelimeyi kodlanmis haliyle yazdiriniz.
+> # 3. Kodlari geri cevirip kelimeleri tek satirda yazdiriniz.
+> ```
+
+**Beklenen çıktı**
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "sos" | ruby mors.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> sos: ... --- ...
+> Geri cevrilen: sos
+> ```
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "Merhaba Dunya!" | ruby mors.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> Merhaba: -- . .-. .... .- -... .-
+> Dunya!: -.. ..- -. -.-- .- ?
+> Geri cevrilen: merhaba dunya?
+> ```
+
+> **⌨️ Terminal**
+>
+> ```bash
+> echo "ders 2026" | ruby mors.rb
+> ```
+
+> **🖥️ Çıktı**
+>
+> ```
+> ders: -.. . .-. ...
+> 2026: ? ? ? ?
+> Geri cevrilen: ders ????
 > ```
