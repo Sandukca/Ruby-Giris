@@ -74,9 +74,9 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 
 ### Hafta 12: Uygulama
 
-Laboratuvarda iki oturumda yapılmaktadır. Süre 1 saattir. Program `Hafta12` klasöründe `main.rb` dosyasına yazılmaktadır.
+Laboratuvarda iki oturumda yapılmıştır. Süre 1 saattir. Program `Hafta12` klasöründe `main.rb` dosyasına yazılmaktadır.
 
-| Oturum | Soru | Konu |
-| --- | --- | --- |
-| 1. oturum | [Hafta-12-Uygulama-A.md](Hafta-12-Uygulama-A.md) | Sınav sonuçları (kayan not): girdiden ad → puan sözlüğü kurma, 25–85 arası puanların ortalamasına göre kayan harf sınırlarıyla `case/when`, ortalamayı metotlara parametreyle verme, harf dağılımını sözlükte sayma. |
-| 2. oturum | [Hafta-12-Uygulama-B.md](Hafta-12-Uygulama-B.md) | Kütüphane ödünç takibi: `BOOKS` sözlüğü ve `LIMIT` sabitiyle iade durumu (`case/when`), kademeli gecikme cezası, üye başına toplam cezayı sözlükte biriktirme. |
+| Oturum | Soru | Konu | Çözüm |
+| --- | --- | --- | --- |
+| 1. oturum | [Hafta-12-Uygulama-A.md](Hafta-12-Uygulama-A.md) | Sınav sonuçları (kayan not): girdiden ad → puan sözlüğü kurma, 25–85 arası puanların ortalamasına göre kayan harf sınırlarıyla `case/when`, ortalamayı metotlara parametreyle verme, harf dağılımını sözlükte sayma. | [Hafta-12-Uygulama-A-cozum.md](Hafta-12-Uygulama-A-cozum.md) |
+| 2. oturum | [Hafta-12-Uygulama-B.md](Hafta-12-Uygulama-B.md) | Kütüphane ödünç takibi: `BOOKS` sözlüğü ve `LIMIT` sabitiyle iade durumu (`case/when`), kademeli gecikme cezası, üye başına toplam cezayı sözlükte biriktirme. | [Hafta-12-Uygulama-B-cozum.md](Hafta-12-Uygulama-B-cozum.md) |
