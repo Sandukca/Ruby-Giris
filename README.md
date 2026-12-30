@@ -71,3 +71,11 @@ Laboratuvarda iki oturumda yapılmıştır. Süre 50 dakikadır. Program `Hafta1
 | Dosya | Konu | Açıklama |
 | --- | --- | --- |
 | [Hafta-12-Odev.md](Hafta-12-Odev.md) | Sözlük (Hash) ve `case/when` | Sözlük oluşturma, okuma, ekleme, `=>` ile `>=` farkı, `key?` ve `nil` tuzağı, `each`/`select`/`sort_by`/`max_by`, sözlükle sayma ve `tally`. Kapsam: ana programdaki değişkenin metotta görülmemesi, sözlüğü parametre olarak verme, değişmeyen tablolar için sabit, sayı ile sözlüğün metotta değiştirilmesi arasındaki fark, `!` ile biten metotlar. `case/when` ve aralıklar. Egzersiz 1–3 (kelime sıklığı, optik form, mini stok) adım adım çözümlü; bitirenler için 5 egzersiz (anagram grupları, tekilleştirme, fiyat listesi birleştirme, oy sayımı, Mors alfabesi) yalnızca şablon ve beklenen çıktılarla. Teslim edilmez. |
+
+### Hafta 12: Uygulama
+
+Laboratuvarda iki oturumda yapılmaktadır. Süre 1 saattir. Program `Hafta12` klasöründe `main.rb` dosyasına yazılmaktadır.
+
+| Oturum | Soru | Konu |
+| --- | --- | --- |
+| 1. oturum | [Hafta-12-Uygulama-A.md](Hafta-12-Uygulama-A.md) | Sınav sonuçları (kayan not): girdiden ad → puan sözlüğü kurma, 25–85 arası puanların ortalamasına göre kayan harf sınırlarıyla `case/when`, ortalamayı metotlara parametreyle verme, harf dağılımını sözlükte sayma. |
